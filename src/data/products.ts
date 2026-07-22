@@ -6,7 +6,18 @@ export type Product = {
   tagline: string;
   description: string;
   accent: string;
-  pattern: 'orbit' | 'pulse' | 'nova' | 'echo' | 'drift' | 'flash';
+  pattern:
+    | 'orbit'
+    | 'pulse'
+    | 'nova'
+    | 'echo'
+    | 'drift'
+    | 'flash'
+    | 'volt'
+    | 'haze'
+    | 'bolt'
+    | 'reef'
+    | 'ember';
 };
 
 export const products: Product[] = [
@@ -75,6 +86,61 @@ export const products: Product[] = [
       'Cap flat-brim con panel frontal estructurado y parche Flash bordado. Interior moisture-wicking.',
     accent: '#FF4DB8',
     pattern: 'flash',
+  },
+  {
+    slug: 'chaqueta-volt',
+    name: 'Chaqueta Volt',
+    price: 118,
+    category: 'Tops',
+    tagline: 'Shell ligero, cierre técnico.',
+    description:
+      'Chaqueta windbreaker con cremallera YKK, capucha packable y logo Volt reflectante. Ideal para media estación.',
+    accent: '#A8FF3D',
+    pattern: 'volt',
+  },
+  {
+    slug: 'pantalon-haze',
+    name: 'Pantalón Haze',
+    price: 72,
+    category: 'Bottoms',
+    tagline: 'Wide leg, wash suave.',
+    description:
+      'Pantalón wide-leg en twill lavado con pinzas y cintura elástica interna. Caída Haze con bolsillos laterales.',
+    accent: '#9B8CFF',
+    pattern: 'haze',
+  },
+  {
+    slug: 'mochila-bolt',
+    name: 'Mochila Bolt',
+    price: 54,
+    category: 'Accesorios',
+    tagline: '18 L, compartimento laptop.',
+    description:
+      'Mochila de nylon ripstop con panel acolchado para 15", correas pecho y bolsillo frontal Bolt con cremallera.',
+    accent: '#00C2FF',
+    pattern: 'bolt',
+  },
+  {
+    slug: 'calcetines-reef',
+    name: 'Calcetines Reef',
+    price: 14,
+    category: 'Accesorios',
+    tagline: 'Pack x3, rib colorido.',
+    description:
+      'Trio de calcetines crew en algodón peinado con rib contrastado Reef. Refuerzo en talón y puntera.',
+    accent: '#20E3B2',
+    pattern: 'reef',
+  },
+  {
+    slug: 'beanie-ember',
+    name: 'Beanie Ember',
+    price: 26,
+    category: 'Accesorios',
+    tagline: 'Lana merino, fold corto.',
+    description:
+      'Beanie de merino con fold de 5 cm y etiqueta Ember tejida. Calor sin volumen para look diario.',
+    accent: '#FF6B35',
+    pattern: 'ember',
   },
 ];
 

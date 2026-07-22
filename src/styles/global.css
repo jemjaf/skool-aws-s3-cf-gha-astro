@@ -444,6 +444,41 @@ p {
     conic-gradient(from 40deg, #1a0814, color-mix(in srgb, var(--accent) 70%, #fff), #1a0814 70%);
 }
 
+.pattern-volt {
+  background:
+    linear-gradient(135deg, transparent 45%, color-mix(in srgb, var(--accent) 85%, white) 45% 55%, transparent 55%),
+    linear-gradient(225deg, #0e1a08, color-mix(in srgb, var(--accent) 40%, #142410));
+}
+
+.pattern-haze {
+  background:
+    radial-gradient(ellipse at 40% 30%, color-mix(in srgb, var(--accent) 55%, white), transparent 50%),
+    linear-gradient(160deg, #1a1428, color-mix(in srgb, var(--accent) 40%, #241c38));
+}
+
+.pattern-bolt {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--accent) 50%, #0a1820) 0 8px,
+      transparent 8px 16px
+    ),
+    linear-gradient(180deg, #061820, color-mix(in srgb, var(--accent) 45%, #0a2430));
+}
+
+.pattern-reef {
+  background:
+    radial-gradient(circle at 25% 75%, color-mix(in srgb, var(--accent) 70%, white) 0 12%, transparent 13%),
+    radial-gradient(circle at 70% 30%, color-mix(in srgb, var(--accent) 50%, white) 0 8%, transparent 9%),
+    linear-gradient(145deg, #062820, color-mix(in srgb, var(--accent) 40%, #0a3028));
+}
+
+.pattern-ember {
+  background:
+    radial-gradient(circle at 50% 80%, color-mix(in srgb, var(--accent) 75%, white), transparent 40%),
+    linear-gradient(180deg, #2a1008, color-mix(in srgb, var(--accent) 45%, #3a180c));
+}
+
 .visual-sheen {
   position: absolute;
   inset: 0;
