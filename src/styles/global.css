@@ -1,12 +1,12 @@
 :root {
-  --ink: #0c0f14;
-  --paper: #fff8ef;
-  --paper-deep: #f3e8d8;
-  --lemon: #ffe566;
-  --coral: #ff5c4d;
-  --mint: #3ddc97;
-  --sky: #6c8cff;
-  --muted: #5c6470;
+  --ink: #0b1a2b;
+  --paper: #f4f8fc;
+  --paper-deep: #e4eef8;
+  --lemon: #7eb6ff;
+  --coral: #3b82f6;
+  --mint: #60a5fa;
+  --sky: #2563eb;
+  --muted: #5a6b7d;
   --line: color-mix(in srgb, var(--ink) 12%, transparent);
   --radius: 1.25rem;
   --font-display: 'Syne', sans-serif;
