@@ -3,15 +3,21 @@ name: Despliegue Continuo de Popshop a AWS CloudFront y S3
 on:
   push:
     branches:
-      - main
+      - develop
+      - production
+    paths-ignore:
+      - README.md
+      - .gitignore
 
 permissions:
   id-token: write   # This is required for requesting the JWT
-  contents: read    # This is required for actions/checkout
+  contents: read    # This is required for actions/checkout 
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    # github.ref_name == 'main' && 'production' || 'develop'
+    environment: ${{ github.ref_name }}
     steps:
       # 1. Descargar el código fuente
       - name: Checkout de código
@@ -40,8 +46,8 @@ jobs:
 
       # 6. Transferir la compilación directamente al bucket de S3
       - name: Desplegar a S3
-        run: aws s3 sync ./dist/ s3://amazon-s3-cf-actions-static-website-dev --delete
+        run: aws s3 sync ./dist/ s3://${{ vars.S3_BUCKET_NAME }} --delete
 
       # 7. Invalidar la caché de CloudFront
       - name: Invalidar caché de CloudFront
-        run: aws cloudfront create-invalidation --distribution-id E2MU06GKBJAWYV --paths "/*"
+        run: aws cloudfront create-invalidation --distribution-id ${{ vars.CLOUDFRONT_DISTRIBUTION_ID }} --paths "/*"
