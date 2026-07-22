@@ -39,12 +39,16 @@ const pathname = Astro.url.pathname;
         </a>
         <ul class="nav-links">
           <li>
-            <a href="/tienda" aria-current={pathname.startsWith('/tienda') ? 'page' : undefined}
+            <a
+              href="/tienda.html"
+              aria-current={pathname.startsWith('/tienda') ? 'page' : undefined}
               >Tienda</a
             >
           </li>
           <li class="hide-sm">
-            <a href="/nosotros" aria-current={pathname.startsWith('/nosotros') ? 'page' : undefined}
+            <a
+              href="/nosotros.html"
+              aria-current={pathname.startsWith('/nosotros') ? 'page' : undefined}
               >Nosotros</a
             >
           </li>

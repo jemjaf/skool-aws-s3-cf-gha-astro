@@ -12,7 +12,7 @@ const { slug } = Astro.params;
 const product = getProduct(slug!);
 
 if (!product) {
-  return Astro.redirect('/404');
+  return Astro.redirect('/404.html');
 }
 ---
 
@@ -34,7 +34,7 @@ if (!product) {
         <button class="btn btn-lemon" type="button" data-add-to-cart={product.slug}>
           Añadir al carrito
         </button>
-        <a class="btn btn-ghost" href="/tienda">Volver a tienda</a>
+        <a class="btn btn-ghost" href="/tienda.html">Volver a tienda</a>
       </div>
     </div>
   </section>

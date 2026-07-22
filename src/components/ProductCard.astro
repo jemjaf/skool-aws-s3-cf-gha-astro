@@ -9,7 +9,7 @@ interface Props {
 const { product } = Astro.props;
 ---
 
-<a class="product-card" href={`/producto/${product.slug}`}>
+<a class="product-card" href={`/producto/${product.slug}.html`}>
   <div class="product-visual" style={`--accent: ${product.accent}`}>
     <div class={`pattern pattern-${product.pattern}`}></div>
     <div class="visual-sheen"></div>
